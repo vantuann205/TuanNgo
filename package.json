@@ -14,7 +14,7 @@
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "^12.6.11",
-		"@astrojs/vercel": "^8.0.0",
+		"@astrojs/vercel": "^9.0.5",
 		"astro": "^5.15.9",
 		"typescript": "5.8.3"
 	},
@@ -27,5 +27,8 @@
 		"dev": "astro dev",
 		"preview": "astro preview"
 	},
-	"type": "module"
+	"type": "module",
+	"engines": {
+		"node": ">=20"
+	}
 }
