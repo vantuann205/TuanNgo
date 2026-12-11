@@ -10,7 +10,7 @@ import Pill from '../../components/Pill.astro';
 
 const { slug } = Astro.params;
 const work = await getCollection('work');
-const entry = work.find((e) => e.id === slug);
+const entry = work.find((e) => e.id === slug || e.id === `${slug}.md` || e.id.replace(/\.md$/, '') === slug);
 
 if (!entry) return Astro.redirect('/404');
 
