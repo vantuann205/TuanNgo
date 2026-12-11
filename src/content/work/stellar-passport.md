@@ -12,7 +12,7 @@ tags:
   - Passkey
 ---
 
-Live dApp: [PassportPerks](https://stellar-passport-voucher.vercel.app)
+Live dApp: [perks.dpaii.id.vn](https://perks.dpaii.id.vn)
 
 Issuers fund a campaign. Trustless Work-style escrow holds the budget. Builders with a Stellar Passport score, hackathon badge, and verified GitHub can claim a voucher, then redeem it once into a passkey smart wallet on Stellar testnet. No browser-extension wallet.
 
