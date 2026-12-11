@@ -8,9 +8,11 @@ import PortfolioPreview from '../components/PortfolioPreview.astro';
 import Hero from '../components/Hero.astro';
 import Grid from '../components/Grid.astro';
 
-const projects = (await getCollection('work')).sort(
-	(a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
-);
+const projects = (await getCollection('work')).sort((a, b) => {
+	const featured = Number(Boolean(b.data.featured)) - Number(Boolean(a.data.featured));
+	if (featured !== 0) return featured;
+	return b.data.publishDate.valueOf() - a.data.publishDate.valueOf();
+});
 ---
 
 <BaseLayout
@@ -21,7 +23,7 @@ const projects = (await getCollection('work')).sort(
 		<main class="wrapper stack gap-8">
 			<Hero
 				title="My Work"
-				tagline="See my most recent projects below to get an idea of my past experience."
+				tagline="Work at LYFE, then projects with a live site or Github link."
 				align="start"
 			/>
 			<Grid variant="offset">

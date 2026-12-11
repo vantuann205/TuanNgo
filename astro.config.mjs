@@ -5,7 +5,7 @@ import vercel from "@astrojs/vercel";
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://tuanng.dev",
+	site: "https://tuangngo.cv",
 	output: "server",
 	integrations: [],
 	adapter: vercel(),
