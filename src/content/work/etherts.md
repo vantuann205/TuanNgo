@@ -1,12 +1,13 @@
 ---
 title: EternTS
 publishDate: 2026-03-01 00:00:00
-img: /assets/stock-2.jpg
-img_alt: EternTS
+img: /assets/work/etherts.jpg
+img_alt: EternTS Cardano token swap and live chart
 description: |
-  Live frontend on Vercel.
+  Cardano token trading UI with live charts and wallet connect.
 tags:
   - Frontend
+  - Cardano
 ---
 
 Website: [etherts.vercel.app](https://etherts.vercel.app)  

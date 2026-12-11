@@ -1,8 +1,8 @@
 ---
 title: Silent Recall
 publishDate: 2026-09-01 00:00:00
-img: /assets/stock-2.jpg
-img_alt: Silent Recall product recall eligibility
+img: /assets/work/silent-recall.jpg
+img_alt: SilentRecall privacy-preserving product recall landing page
 description: |
   Privacy-preserving product recall eligibility with Midnight and zero-knowledge proofs.
 tags:

@@ -1,8 +1,8 @@
 ---
 title: MedID
 publishDate: 2025-05-01 00:00:00
-img: /assets/stock-3.jpg
-img_alt: MedID decentralized medical identity
+img: /assets/work/medid.jpg
+img_alt: MedID create health identity screen
 featured: true
 description: |
   Cardano Blockchain Hackathon 2025 – 2nd Place. Frontend for a medical identity dApp.

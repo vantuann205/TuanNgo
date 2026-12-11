@@ -1,12 +1,13 @@
 ---
 title: ZK Petition
 publishDate: 2026-06-01 00:00:00
-img: /assets/stock-4.jpg
-img_alt: ZK Petition
+img: /assets/work/zk-petition.jpg
+img_alt: ZKPetition anonymous blockchain petitions landing page
 description: |
-  Zero-knowledge petition dApp.
+  Anonymous petition dApp using zero-knowledge proofs.
 tags:
   - ZK
+  - Cardano
 ---
 
 Website: [zkpetition.vercel.app](https://zkpetition.vercel.app)  

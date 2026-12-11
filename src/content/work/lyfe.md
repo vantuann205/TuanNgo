@@ -1,8 +1,8 @@
 ---
 title: LYFE Technology JSC
 publishDate: 2026-12-01 00:00:00
-img: /assets/stock-1.jpg
-img_alt: Full-stack work at LYFE Technology JSC
+img: /assets/work/lyfe.jpg
+img_alt: HomeMatch property listings and Hanoi map
 featured: true
 description: |
   Full-Stack Software Engineer · 06/2026 – 12/2026. Property platform and Social Automation with the team.
@@ -12,7 +12,7 @@ tags:
   - Automation
 ---
 
-One employer, two products.
+One employer, two products. Live property site: [homematch.vn](https://homematch.vn)
 
 ## Property platform
 

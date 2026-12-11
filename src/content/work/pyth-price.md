@@ -1,9 +1,8 @@
 ---
 title: Pyth Price Data
 publishDate: 2026-03-01 00:00:00
-img: /assets/stock-2.jpg
-img_alt: Real-time top crypto prices from Pyth
-featured: true
+img: /assets/work/pyth-price.jpg
+img_alt: Top 10 crypto prices dashboard from Pyth
 description: |
   Real-time top 10 crypto prices dashboard, polled from the Pyth Network.
 tags:

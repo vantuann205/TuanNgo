@@ -1,10 +1,10 @@
 ---
 title: BidLock
 publishDate: 2026-12-01 00:00:00
-img: /assets/stock-1.jpg
-img_alt: BidLock CKB hackathon app
+img: /assets/work/bidlock.jpg
+img_alt: BidLock Fiber auction protocol landing page
 description: |
-  CKB hackathon app with a live site.
+  CKB Fiber auction protocol — live rooms, hold invoices, wallet connect.
 tags:
   - Nervos CKB
   - Hackathon

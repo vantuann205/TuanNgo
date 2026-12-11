@@ -1,8 +1,8 @@
 ---
 title: CKB Upgrade Watch
 publishDate: 2026-11-01 00:00:00
-img: /assets/stock-4.jpg
-img_alt: CKB script and lock inspector
+img: /assets/work/ckb-upgrade-watch.jpg
+img_alt: CKB Upgrade Watch script inspector
 featured: true
 description: |
   Read-only CKB script, transaction, and lock-authority inspector.
